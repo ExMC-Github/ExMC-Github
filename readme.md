@@ -13,7 +13,7 @@ This is ExRFy(ExMC-Github)</h3>
 <div align="center">
 <img src="https://github-readme-stats.shion.dev/api?username=ExMC-Github&show_icons=true&count_private=true">
 <img src="https://stats.justsong.cn/api/bilibili/?id=229776086"><br>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ExMC-Github&layout=compact&theme=buefy&hide_border=true" alt="Most Used Languages" /><br>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ExMC-Github&layout=compact&hide_border=true" alt="Most Used Languages" /><br>
 </div>
 
 #### Workspace
