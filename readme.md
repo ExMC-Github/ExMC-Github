@@ -12,8 +12,11 @@ This is ExRFy(ExMC-Github)</h3>
 #### My Status
 <div align="center">
 <img src="https://github-readme-stats.shion.dev/api?username=ExMC-Github&show_icons=true&count_private=true">
+  
 <img src="https://stats.justsong.cn/api/bilibili/?id=229776086">
+
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ExMC-Github&layout=compact&theme=buefy&hide_border=true" alt="Most Used Languages" />
+
 </div>
 
 #### Workspace
